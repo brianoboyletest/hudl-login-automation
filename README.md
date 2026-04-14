@@ -77,7 +77,7 @@ Assertions validate user-facing outcomes rather than relying on low-value checks
 - Clone the repository
 
 ```bash
-  git clone <your-repo-url>
+  git clone https://github.com/brianoboyletest/hudl-login-automation.git
   cd hudl-login-automation
 ```
 
