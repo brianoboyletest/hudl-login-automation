@@ -1,5 +1,11 @@
 ## Hudl Login Automation - QA Take Home Assessment
 
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![Pytest](https://img.shields.io/badge/Tested%20with-Pytest-green)
+![Selenium](https://img.shields.io/badge/Automation-Selenium-orange)
+
+This project was completed as part of a QA take-home assessment.
+
 ## Overview
 
 This project is an end-to-end UI automation suite for the Hudl login flow using Python, Selenium, and Pytest.
